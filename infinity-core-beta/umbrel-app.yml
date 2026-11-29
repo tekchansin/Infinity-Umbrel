@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta32"
+version: "14.0-beta33"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,8 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  UPnP streamers: Autoplay goes on after the last track, and queue changes (Play next, remove, move) reach the
-  streamer; streamers that forget the track at its end go on to the next song instead of pausing.
+  Output groups: Infinity Link devices and AirPlay speakers play one song together, in step — pause, seek and skip
+  move all of them, each keeps its own volume and delay. Precision Upsampling: Test this computer, Headroom Auto and
+  DSD out about twice as fast on Intel and AMD. Link boxes update from Settings › Audio & Devices › Link Devices.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []

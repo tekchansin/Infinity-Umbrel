@@ -6,7 +6,7 @@ version: "3.7"
 # ponytail: amd64-only image (no arm64 index entry yet) — Umbrel's official store needs both; fine for a community store.
 services:
   server:
-    image: ghcr.io/tekchansin/infinity-core:14.0-beta32@sha256:4d43af88d7bbffc4656bfcd4134ed5304818a38b6ae9eaede9339db72e6628e2
+    image: ghcr.io/tekchansin/infinity-core:14.0-beta33@sha256:a0cee163934971a038ffdbebb01ad4131e1d1d8803a55cc34ac94631feb3694d
     network_mode: host
     restart: on-failure
     stop_grace_period: 30s
