@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta34"
+version: "14.0-beta35"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,7 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Infinity Link DAPs: a DAP's songs that vanished from the library come back by themselves as soon as it connects.
-  EQ and PEQ: Minimum or Linear phase. Phone page: thousands of playlist files no longer freeze it, playlists by
-  kind with a search field.
+  Updates from Settings › About install again (14.0-beta34 could not be installed from there).
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
