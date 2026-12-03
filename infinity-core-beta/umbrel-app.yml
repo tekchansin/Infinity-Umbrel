@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta40"
+version: "14.0-beta41"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Library Health is new: missing tags found online (nothing written until you tick it), a Quality check of every
-  file (made from an MP3, raised from 44.1 kHz, 16 bits in a 24-bit file), and everything in tabs. Settings gets a menu
-  you can fold away. Fixes for Precision Upsampling on slower boxes, player groups, UPnP queues and pairing safety.
+  Share what you are playing as a picture — Cover, Your setup or Signal path, post or story — to X, Threads, Facebook
+  or Instagram with #InfinityCore. True quality: one dot for what each file really holds (Hi-Res, Upsampled, From MP3).
+  Traditional Chinese (Taiwan), reviewed translations, and Quality check / network player fixes.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
