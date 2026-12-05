@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta43"
+version: "14.0-beta44"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Albums kept as one file with a .cue sheet show as their tracks, named from the sheet in any language, and play
-  gapless. Network players (UPnP / DLNA, Google Cast) play CUE albums, and a DAP's CUE or SACD ISO albums too. A shared
-  device whose network port another program already used moves to a free port by itself.
+  Song, artist and album names saved in an older Chinese, Japanese, Korean, Thai or Cyrillic encoding (common in MP3
+  and WAV files) show as written, not as letters like "Ê®´ó»ª". Songs already in your library are read again by
+  themselves the first time Infinity Core starts.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
