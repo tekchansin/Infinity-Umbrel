@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta45"
+version: "14.0-beta46"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,10 +35,10 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Crash and stall fixes from your log reports. Quality check reads DSD files right — before, every DSD file said
-  "Hi-Res, music up to 140 kHz"; now it shows how high the music really goes and says when a DSD was most likely made
-  from a CD. A music folder that shows nothing for a moment (a disk not mounted yet) no longer empties your library,
-  an Infinity Link DAP stuck at 0:00 starts by itself, and network players no longer start a song at its end.
+  Files you move keep their plays, favourites, playlist places and Quality check. Every Library tab keeps its place —
+  Folders opens the folder you left, each tab comes back where you scrolled. A Mac or Windows computer that uses this
+  Infinity Core no longer pauses the music in other rooms when it goes to sleep; only what plays on its own speakers
+  pauses.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
