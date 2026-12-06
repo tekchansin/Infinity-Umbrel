@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta46"
+version: "14.0-beta47"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,10 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Files you move keep their plays, favourites, playlist places and Quality check. Every Library tab keeps its place —
-  Folders opens the folder you left, each tab comes back where you scrolled. A Mac or Windows computer that uses this
-  Infinity Core no longer pauses the music in other rooms when it goes to sleep; only what plays on its own speakers
-  pauses.
+  Network players built on MPD (iFi ZEN Stream, Volumio, moOde and others) can seek — dragging the bar jumped to the
+  next song. A network player that gives up on a song's first try gets it again by itself. A DAP or shared device that
+  loses its sound for a moment plays on at the song's own sample rate.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
