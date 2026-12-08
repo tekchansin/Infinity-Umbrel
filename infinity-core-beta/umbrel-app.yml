@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta47"
+version: "14.0-beta48"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Network players built on MPD (iFi ZEN Stream, Volumio, moOde and others) can seek — dragging the bar jumped to the
-  next song. A network player that gives up on a song's first try gets it again by itself. A DAP or shared device that
-  loses its sound for a moment plays on at the song's own sample rate.
+  Home changes with the greeting — morning, afternoon and evening: four picks of the day by four artists, four Artists of
+  the day, fresh mixes. New for you › Explore: albums from artists like yours that you don't have yet. An album with one
+  song shows as a song and plays from its cover; single songs in one folder show as one card.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
