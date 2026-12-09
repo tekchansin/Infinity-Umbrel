@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta51"
+version: "14.0-beta52"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,8 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Music you have just added to a media server plays from its folders straight away: a song just added to a NAS (DSF / DSD
-  most of all) no longer says "cannot open it" until Infinity Core has read the server again or was restarted.
+  Balance L/R in Infinity DSP: moves the sound between your left and right ear, 0.1 dB a step, up to 15 dB, only one side
+  turned down so nothing can clip. Sync to DAP moves several files at once. Away from home: Tailscale 1.106.3 with Go
+  1.27.5, the latest security fixes.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
