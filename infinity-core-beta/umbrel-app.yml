@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta49"
+version: "14.0-beta50"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Your own artist pictures: an artist.jpg in the artist's folder is used ahead of any picture from the internet. A network
-  player that does not start a track is no longer lowered in rate without asking: Infinity Core asks first, and the signal
-  path shows any saved limit with Remove limit. Settings, Infinity DSP and Sync stay one block in the middle of a wide screen.
+  Play several playlists at once: press and hold a playlist to tick it, tick more, then Shuffle or Play (on the phone too);
+  a song in more than one of them plays once. Shuffle now begins with a random track, not always the first. Genres ›
+  Genres from › Your tags, as written: every genre tag you wrote is a genre of its own, nothing added or grouped.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
