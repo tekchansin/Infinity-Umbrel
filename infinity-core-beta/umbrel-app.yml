@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta52"
+version: "14.0-beta53"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Balance L/R in Infinity DSP: moves the sound between your left and right ear, 0.1 dB a step, up to 15 dB, only one side
-  turned down so nothing can clip. Sync to DAP moves several files at once. Away from home: Tailscale 1.106.3 with Go
-  1.27.5, the latest security fixes.
+  Away from home shows who you are signed in to Tailscale as, the tailnet, this computer and until when the sign-in
+  lasts, with Sign in again. Every Infinity device on your tailnet is listed with when its sign-in ends, amber two weeks
+  before; a device on another Tailscale account is marked.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
