@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta53"
+version: "14.0-beta54"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,9 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Away from home shows who you are signed in to Tailscale as, the tailnet, this computer and until when the sign-in
-  lasts, with Sign in again. Every Infinity device on your tailnet is listed with when its sign-in ends, amber two weeks
-  before; a device on another Tailscale account is marked.
+  Covers now show on every UPnP / DLNA player (Qobuz, TIDAL, radio logos — served by Infinity Core itself), an album
+  whose album artist holds several names shows once whether it comes from this computer or your DAP, and Device settings
+  shows DSD512 instead of "DSD557" for a 48 kHz-family DAP.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
