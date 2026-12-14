@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta55"
+version: "14.0-beta56"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,8 +35,8 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  A UPnP / DLNA player that names the next song too early (Shanling Q2 and others) no longer skips songs or loops one:
-  Infinity Core stays on the song until it ends.
+  A UPnP / DLNA player that stops answering the network search (Volumio Motivo and others) no longer drops out of the
+  list while it plays, and Next on a paused one starts the next song from the beginning.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
