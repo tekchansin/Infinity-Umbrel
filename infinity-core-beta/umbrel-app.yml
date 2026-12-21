@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.0-beta58"
+version: "14.0-beta59"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,9 +35,8 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  UPnP / DLNA players go on to the right next song: the iFi ZEN Stream no longer stops at the start of a song, and quick
-  changes to the queue no longer leave a player with the wrong one. A media server's original files are taken instead of
-  its MP3 copies (scan it again). On the phone, the Qobuz and TIDAL pages have their own search.
+  Precision Upsampling to DSD plays 48 kHz songs cleanly on more USB DACs: DSD now goes out at the 44.1 kHz rates most
+  DACs expect, and at the 48 kHz ones only when the DAC has no other.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
