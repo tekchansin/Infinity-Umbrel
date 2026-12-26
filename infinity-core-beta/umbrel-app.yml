@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "14.1"
+version: "14.2"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,8 +35,8 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  Infinity Core in German, French, Italian and Russian, next to English, Thai, Chinese, Japanese and Korean. Playlists
-  made of songs from your DAP keep their own songs when the DAP goes away and comes back.
+  TIDAL › What's new shows TIDAL's own lists for you, and Home has the new releases of the artists you follow there. A
+  5.1 file plays all its channels, mixed down to stereo. Several genres in one tag are separate genres.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
