@@ -22,7 +22,7 @@ environment:
     note: Your time zone, e.g. Asia/Bangkok or Europe/London — for the daily backup and the times Infinity Core shows.
 category: media
 name: Infinity Core (beta)
-version: "15.0-beta2"
+version: "15.0-beta3"
 tagline: Your music library, Qobuz and TIDAL on your Infinity DAP and speakers
 icon: https://raw.githubusercontent.com/tekchansin/Infinity-Umbrel/main/infinity-core-beta/icon.png
 description: >-
@@ -35,8 +35,8 @@ description: >-
   shown in a browser that is already paired (Settings › Devices & Sharing) or in this app's logs (right-click the
   app › Settings › View logs).
 releaseNotes: >-
-  A change to the Equalizer, PEQ or Balance is heard right away on an Infinity Zero and other Infinity Link devices.
-  Gemini joins the AI assistants: Settings › AI › Connect an AI assistant.
+  With Anantar Ultimate v15.0-beta7, your DAP asks you once before Infinity Core opens its music files or sets up its Link
+  Anywhere. Playing music needs no permission. Songs no longer stop after about two and a half minutes on some players.
 developer: Anantar Ultimate
 website: https://anantarultimate.com
 dependencies: []
